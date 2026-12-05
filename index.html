@@ -60,17 +60,29 @@ const UI = {
        qrNote:"Bu kartı açmak için kodu taratın", share:"Bağlantıyı paylaş", copied:"Bağlantı kopyalandı",
        map:"Haritada aç", foot:"kişisel · iletişim kartı", LA:"ADRES", langs:"Dil seçimi",
        LT:"TELEFON", LC:"CEP", LE:"E-POSTA", LO:"OFİS", LK:"KEP", ext:"Dahili", ipLbl:"IP Tel", ofisLbl:"Ofis",
-       waMsg:"Merhaba, dijital kartvizitiniz aracılığıyla ulaşıyorum." },
+       waMsg:"Merhaba, dijital kartvizitiniz aracılığıyla ulaşıyorum.",
+       gTitle:"Rehbere kaydetmek için", g1:"Açılan kişi ekranında aşağı kaydırın.", g2:"“Yeni Kişi Oluştur”a dokunun.",
+       gWarn:"Üstteki ✓ veya “Bitti” kişiyi kaydetmez, yalnızca ekranı kapatır.", gNew:"Yeni Kişi Oluştur",
+       gGo:"Devam", gAgain:"Tekrar dene", gClose:"Kapat", gAfter:"Kişi kaydedilmediyse tekrar deneyebilirsiniz.",
+       andr:"Dosya indirildi. Bildirimden açıp “Kişiler”i seçin." },
   en:{ add:"Add to Contacts", callOfis:"Office", callCep:"Mobile", whatsapp:"WhatsApp", email:"Email", linkedin:"LinkedIn",
        qrNote:"Scan to open this card", share:"Share link", copied:"Link copied",
        map:"Open in maps", foot:"personal · contact card", LA:"ADDRESS", langs:"Language",
        LT:"PHONE", LC:"MOBILE", LE:"EMAIL", LO:"OFFICE", ext:"Ext.", ipLbl:"IP Phone", ofisLbl:"Office",
-       waMsg:"Hello, I am reaching out via your digital business card." },
+       waMsg:"Hello, I am reaching out via your digital business card.",
+       gTitle:"To save this contact", g1:"Scroll down on the contact screen that opens.", g2:"Tap “Create New Contact”.",
+       gWarn:"The ✓ or “Done” at the top only closes the screen; it does not save the contact.", gNew:"Create New Contact",
+       gGo:"Continue", gAgain:"Try again", gClose:"Close", gAfter:"If the contact was not saved, you can try again.",
+       andr:"File downloaded. Open it from the notification and choose Contacts." },
   pt:{ add:"Adicionar aos Contatos", callOfis:"Fixo", callCep:"Celular", whatsapp:"WhatsApp", email:"E-mail", linkedin:"LinkedIn",
        qrNote:"Escaneie para abrir este cartão", share:"Compartilhar link", copied:"Link copiado",
        map:"Abrir no mapa", foot:"cartão de contato pessoal", LA:"ENDEREÇO", langs:"Idioma",
        LT:"TELEFONE", LC:"CELULAR", LE:"E-MAIL", LO:"ESCRITÓRIO", ext:"Ramal", ipLbl:"IP Tel", ofisLbl:"Escritório",
-       waMsg:"Olá, entro em contato por meio do seu cartão de visita digital." },
+       waMsg:"Olá, entro em contato por meio do seu cartão de visita digital.",
+       gTitle:"Para salvar o contato", g1:"Role para baixo na tela de contato que abrir.", g2:"Toque em “Criar Novo Contato”.",
+       gWarn:"O ✓ ou “OK” no topo apenas fecha a tela; não salva o contato.", gNew:"Criar Novo Contato",
+       gGo:"Continuar", gAgain:"Tentar novamente", gClose:"Fechar", gAfter:"Se o contato não foi salvo, você pode tentar novamente.",
+       andr:"Arquivo baixado. Abra pela notificação e escolha Contatos." },
 };
 </script>
 
@@ -129,7 +141,7 @@ const UI = {
 
   .info{
     text-align:left;font-size:12px;line-height:1.4;color:var(--ink-strong);
-    border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px;
+    border-top:1px solid var(--line);padding-top:16px;margin-top:20px;
     display:grid;gap:8px;
   }
   .irow{display:flex;gap:12px;}
@@ -183,11 +195,36 @@ const UI = {
     margin-top:18px;font-size:10px;font-weight:600;letter-spacing:.16em;
     text-transform:uppercase;color:var(--ink-soft);
   }
+  /* Rehber yönlendirme penceresi (iPhone) ve bildirim (Android) */
+  .guide{position:fixed;inset:0;background:rgba(30,32,34,.55);display:flex;align-items:flex-end;justify-content:center;padding:16px;z-index:10;}
+  .guide[hidden]{display:none;}
+  .gbox{width:100%;max-width:380px;background:#fff;border-radius:10px;padding:22px 20px 18px;text-align:left;box-shadow:0 20px 48px -20px rgba(0,0,0,.5);}
+  .gbox h2{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:var(--ink-strong);margin-bottom:14px;}
+  .mock{border:1px solid var(--line);border-radius:8px;padding:10px 12px 12px;margin-bottom:14px;background:#FAFAF9;font-size:11px;}
+  .mock .bar{display:flex;justify-content:flex-end;margin-bottom:8px;}
+  .mock .tick{width:24px;height:24px;border-radius:50%;background:#E4E4E2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#999;position:relative;}
+  .mock .tick::after{content:"";position:absolute;left:3px;right:3px;top:50%;height:2px;background:#C0392B;transform:rotate(-45deg);}
+  .mock .ln{height:7px;border-radius:4px;background:#E4E4E2;margin:6px auto;}
+  .mock .new{margin-top:12px;padding:8px;border-radius:6px;background:#fff;border:2px solid var(--gold);color:#0A64D8;font-weight:600;text-align:center;font-size:12px;}
+  .mock .arr{text-align:center;color:var(--gold-deep);font-size:14px;line-height:1;margin-top:6px;}
+  .gbox ol{padding-left:20px;font-size:14px;line-height:1.45;color:var(--ink-strong);}
+  .gbox ol li+li{margin-top:4px;}
+  .gwarn{margin-top:10px;font-size:12.5px;line-height:1.4;color:#8A3A2E;background:#FBF1EF;border-radius:6px;padding:8px 10px;}
+  .gafter{margin-top:10px;font-size:12.5px;color:var(--ink);}
+  .gbtns{display:flex;gap:8px;margin-top:16px;}
+  .gbtns .btn{flex:1;}
+  .gbtns .sec{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-strong);font:inherit;font-size:14px;font-weight:600;padding:12px 16px;border-radius:4px;cursor:pointer;}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);background:var(--ink-strong);color:#fff;font-size:13px;line-height:1.4;padding:10px 14px;border-radius:6px;z-index:11;text-align:center;}
+  .toast[hidden]{display:none;}
+  @keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(200,153,46,.0);}50%{box-shadow:0 0 0 6px rgba(200,153,46,.35);}}
+  .btn.nudge{animation:nudge 1.4s ease-in-out 3;}
+  @media (prefers-reduced-motion:reduce){.btn.nudge{animation:none;}}
+
   @media (max-width:360px){ .card{padding:26px 18px 22px;} .name{font-size:25px;} }
   @media (prefers-reduced-motion:reduce){.btn:hover{transform:none;}}
   @media print{
     body{background:#fff;padding:0;} .card{box-shadow:none;}
-    .lang,.share,#vcardBtn{display:none;}
+    .lang,.share,#vcardBtn,.guide,.toast{display:none;}
   }
 </style>
 </head>
@@ -217,10 +254,10 @@ const UI = {
       <span id="birim"></span>
     </div>
 
-    <div class="info" id="info"></div>
-
     <button type="button" class="btn" id="vcardBtn"><span aria-hidden="true">&#8595;</span> <span id="addLbl"></span></button>
     <div class="row" id="actions"></div>
+
+    <div class="info" id="info"></div>
 
     <div class="qrwrap" id="qrwrap">
       <div id="qr"></div>
@@ -231,6 +268,28 @@ const UI = {
     <a class="web" id="webLink" target="_blank" rel="noopener"></a>
     <div class="foot" id="foot"></div>
   </main>
+
+  <div class="guide" id="guide" hidden role="dialog" aria-modal="true" aria-labelledby="gTitle">
+    <div class="gbox">
+      <h2 id="gTitle"></h2>
+      <div class="mock" aria-hidden="true">
+        <div class="bar"><span class="tick">✓</span></div>
+        <div class="ln" style="width:46%"></div>
+        <div class="ln" style="width:70%"></div>
+        <div class="ln" style="width:58%"></div>
+        <div class="arr">↓</div>
+        <div class="new" id="gNew"></div>
+      </div>
+      <ol><li id="g1"></li><li id="g2"></li></ol>
+      <p class="gwarn" id="gWarn"></p>
+      <p class="gafter" id="gAfter" hidden></p>
+      <div class="gbtns">
+        <button type="button" class="btn" id="gGo"></button>
+        <button type="button" class="sec" id="gClose"></button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
@@ -317,9 +376,9 @@ const UI = {
   function drawQR(){
     if (typeof QRCode === "undefined") { $("qr").hidden = true; return; }
     if (!qr) {
-      qr = new QRCode($("qr"),{text:cardUrl(),width:168,height:168,
+      qr = new QRCode($("qr"),{text:cardUrl()+"&k=qr",width:168,height:168,
         colorDark:"#2E3033",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
-    } else { qr.clear(); qr.makeCode(cardUrl()); }
+    } else { qr.clear(); qr.makeCode(cardUrl()+"&k=qr"); }
   }
 
   function setLang(l){
@@ -343,7 +402,7 @@ const UI = {
     clearTimeout(shareTimer); shareTimer=setTimeout(()=>{ b.textContent=UI[lang].share; },2000);
   });
 
-  $("vcardBtn").addEventListener("click",()=>{
+  function indir(){
     const d=KART[lang], u=UI[lang];
     let g=0; const item=()=>"item"+(++g)+".";   // iPhone özel etiketleri için grup öneki
     const etiketli=(prop,label)=>{ const p=item(); return [p+prop, p+"X-ABLabel:"+label]; };
@@ -374,9 +433,37 @@ const UI = {
     a.href=url;a.download=d.ad.replace(/\s+/g,"_")+".vcf";
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 1500);
+  }
+
+  // iPhone/iPad: kişi ekranındaki ✓/Bitti kaydetmez; önce kısa yönlendirme gösterilir.
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
+  const isAndroid = /Android/i.test(navigator.userAgent);
+  let toastTimer=null;
+  function guideText(after){
+    const u=UI[lang];
+    $("gTitle").textContent=u.gTitle; $("g1").textContent=u.g1; $("g2").textContent=u.g2;
+    $("gWarn").textContent=u.gWarn; $("gNew").textContent=u.gNew;
+    $("gAfter").textContent=u.gAfter; $("gAfter").hidden=!after;
+    $("gGo").textContent=after ? u.gAgain : u.gGo; $("gClose").textContent=u.gClose;
+  }
+  function openGuide(){ guideText(false); $("guide").hidden=false; $("gGo").focus(); }
+  function closeGuide(){ $("guide").hidden=true; $("vcardBtn").focus(); }
+  $("gGo").addEventListener("click",()=>{ indir(); guideText(true); });
+  $("gClose").addEventListener("click",closeGuide);
+  $("guide").addEventListener("click",e=>{ if(e.target===$("guide")) closeGuide(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("guide").hidden) closeGuide(); });
+
+  $("vcardBtn").addEventListener("click",()=>{
+    if (isIOS) { openGuide(); return; }
+    indir();
+    if (isAndroid) {
+      const t=$("toast"); t.textContent=UI[lang].andr; t.hidden=false;
+      clearTimeout(toastTimer); toastTimer=setTimeout(()=>{ t.hidden=true; },7000);
+    }
   });
 
   render();
+  if (new URLSearchParams(location.search).get("k")==="qr") $("vcardBtn").classList.add("nudge");
 </script>
 
 <!-- =============================================================
