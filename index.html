@@ -64,7 +64,8 @@ const UI = {
        gTitle:"Rehbere kaydetmek için", g1:"Açılan kişi ekranında aşağı kaydırın.", g2:"“Yeni Kişi Oluştur”a dokunun.",
        gWarn:"Üstteki ✓ veya “Bitti” kişiyi kaydetmez, yalnızca ekranı kapatır.", gNew:"Yeni Kişi Oluştur",
        gGo:"Devam", gAgain:"Tekrar dene", gClose:"Kapat", gAfter:"Kişi kaydedilmediyse tekrar deneyebilirsiniz.",
-       andr:"Dosya indirildi. Bildirimden açıp “Kişiler”i seçin." },
+       andr:"Dosya indirildi. Bildirimden açıp “Kişiler”i seçin.",
+       back:"Bilgilerinizi gönderin", backHint:"Size dönüş yapabilmem için", fTitle:"Bilgilerinizi gönderin", fName:"Ad Soyad", fOrg:"Kurum / Şirket", fRole:"Unvan", fMail:"E-posta", fPhone:"Telefon", fNote:"Not", fPriv:"Bilgileriniz bu sayfada saklanmaz; kendi WhatsApp, SMS veya e-posta uygulamanızdan doğrudan iletilir.", fWa:"WhatsApp ile gönder", fSms:"SMS", fEmail:"E-posta", fNeed:"Lütfen adınızı yazın.", mHead:"Merhaba, iletişim bilgilerim aşağıdadır:", mSubj:"İletişim bilgileri" },
   en:{ add:"Add to Contacts", callOfis:"Office", callCep:"Mobile", whatsapp:"WhatsApp", email:"Email", linkedin:"LinkedIn",
        qrNote:"Scan to open this card", share:"Share link", copied:"Link copied",
        map:"Open in maps", foot:"personal · contact card", LA:"ADDRESS", langs:"Language",
@@ -73,7 +74,8 @@ const UI = {
        gTitle:"To save this contact", g1:"Scroll down on the contact screen that opens.", g2:"Tap “Create New Contact”.",
        gWarn:"The ✓ or “Done” at the top only closes the screen; it does not save the contact.", gNew:"Create New Contact",
        gGo:"Continue", gAgain:"Try again", gClose:"Close", gAfter:"If the contact was not saved, you can try again.",
-       andr:"File downloaded. Open it from the notification and choose Contacts." },
+       andr:"File downloaded. Open it from the notification and choose Contacts.",
+       back:"Share your details", backHint:"So that I can get back to you", fTitle:"Share your details", fName:"Full name", fOrg:"Organization / Company", fRole:"Title", fMail:"Email", fPhone:"Phone", fNote:"Note", fPriv:"Your details are not stored on this page; they are sent directly from your own WhatsApp, SMS or email app.", fWa:"Send via WhatsApp", fSms:"SMS", fEmail:"Email", fNeed:"Please enter your name.", mHead:"Hello, here are my contact details:", mSubj:"Contact details" },
   pt:{ add:"Adicionar aos Contatos", callOfis:"Fixo", callCep:"Celular", whatsapp:"WhatsApp", email:"E-mail", linkedin:"LinkedIn",
        qrNote:"Escaneie para abrir este cartão", share:"Compartilhar link", copied:"Link copiado",
        map:"Abrir no mapa", foot:"cartão de contato pessoal", LA:"ENDEREÇO", langs:"Idioma",
@@ -82,7 +84,8 @@ const UI = {
        gTitle:"Para salvar o contato", g1:"Role para baixo na tela de contato que abrir.", g2:"Toque em “Criar Novo Contato”.",
        gWarn:"O ✓ ou “OK” no topo apenas fecha a tela; não salva o contato.", gNew:"Criar Novo Contato",
        gGo:"Continuar", gAgain:"Tentar novamente", gClose:"Fechar", gAfter:"Se o contato não foi salvo, você pode tentar novamente.",
-       andr:"Arquivo baixado. Abra pela notificação e escolha Contatos." },
+       andr:"Arquivo baixado. Abra pela notificação e escolha Contatos.",
+       back:"Envie seus dados", backHint:"Para que eu possa retornar o contato", fTitle:"Envie seus dados", fName:"Nome completo", fOrg:"Instituição / Empresa", fRole:"Cargo", fMail:"E-mail", fPhone:"Telefone", fNote:"Observação", fPriv:"Seus dados não são armazenados nesta página; são enviados diretamente pelo seu WhatsApp, SMS ou e-mail.", fWa:"Enviar por WhatsApp", fSms:"SMS", fEmail:"E-mail", fNeed:"Por favor, informe seu nome.", mHead:"Olá, seguem meus dados de contato:", mSubj:"Dados de contato" },
 };
 </script>
 
@@ -216,6 +219,24 @@ const UI = {
   .gbtns .sec{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-strong);font:inherit;font-size:14px;font-weight:600;padding:12px 16px;border-radius:4px;cursor:pointer;}
   .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);background:var(--ink-strong);color:#fff;font-size:13px;line-height:1.4;padding:10px 14px;border-radius:6px;z-index:11;text-align:center;}
   .toast[hidden]{display:none;}
+  .back{
+    display:flex;flex-direction:column;align-items:center;width:100%;margin-top:9px;
+    border:1px solid var(--gold);background:#FFFBF2;color:var(--gold-deep);border-radius:4px;
+    padding:9px 8px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;
+  }
+  .back[hidden]{display:none;}
+  .back small{font-size:11px;font-weight:500;color:var(--ink);margin-top:1px;}
+  .back:hover{background:#FDF4E0;}
+  .gbox form{display:grid;gap:9px;}
+  .gbox label{display:grid;gap:3px;font-size:11.5px;font-weight:600;color:var(--ink);letter-spacing:.02em;}
+  .gbox input,.gbox textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink-strong);border:1px solid var(--line);border-radius:4px;padding:8px 10px;width:100%;}
+  .gbox textarea{min-height:56px;resize:vertical;}
+  .gbox input:focus,.gbox textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold);}
+  .gbox .two{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+  .fpriv{font-size:11.5px;line-height:1.4;color:var(--ink);margin-top:2px;}
+  .ferr{font-size:12.5px;color:#8A3A2E;}
+  .gbox .scroll{max-height:calc(100dvh - 64px);overflow-y:auto;}
+  .wa{background:#1F7A4D;border-color:#1F7A4D;}
   @keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(200,153,46,.0);}50%{box-shadow:0 0 0 6px rgba(200,153,46,.35);}}
   .btn.nudge{animation:nudge 1.4s ease-in-out 3;}
   @media (prefers-reduced-motion:reduce){.btn.nudge{animation:none;}}
@@ -224,7 +245,7 @@ const UI = {
   @media (prefers-reduced-motion:reduce){.btn:hover{transform:none;}}
   @media print{
     body{background:#fff;padding:0;} .card{box-shadow:none;}
-    .lang,.share,#vcardBtn,.guide,.toast{display:none;}
+    .lang,.share,#vcardBtn,.guide,.toast,.back{display:none;}
   }
 </style>
 </head>
@@ -256,6 +277,7 @@ const UI = {
 
     <button type="button" class="btn" id="vcardBtn"><span aria-hidden="true">&#8595;</span> <span id="addLbl"></span></button>
     <div class="row" id="actions"></div>
+    <button type="button" class="back" id="backBtn"><span id="backLbl"></span><small id="backHint"></small></button>
 
     <div class="info" id="info"></div>
 
@@ -283,6 +305,7 @@ const UI = {
       <ol><li id="g1"></li><li id="g2"></li></ol>
       <p class="gwarn" id="gWarn"></p>
       <p class="gafter" id="gAfter" hidden></p>
+      <button type="button" class="back" id="gBack" hidden></button>
       <div class="gbtns">
         <button type="button" class="btn" id="gGo"></button>
         <button type="button" class="sec" id="gClose"></button>
@@ -290,6 +313,30 @@ const UI = {
     </div>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>
+
+  <div class="guide" id="form" hidden role="dialog" aria-modal="true" aria-labelledby="fTitle">
+    <div class="gbox scroll">
+      <h2 id="fTitle"></h2>
+      <form id="backForm" novalidate>
+        <label><span id="lName"></span><input id="fName" autocomplete="name" required></label>
+        <label><span id="lOrg"></span><input id="fOrg" autocomplete="organization"></label>
+        <label><span id="lRole"></span><input id="fRole" autocomplete="organization-title"></label>
+        <div class="two">
+          <label><span id="lMail"></span><input id="fMail" type="email" autocomplete="email" inputmode="email"></label>
+          <label><span id="lPhone"></span><input id="fPhone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        </div>
+        <label><span id="lNote"></span><textarea id="fNote"></textarea></label>
+        <p class="ferr" id="fErr" hidden></p>
+        <p class="fpriv" id="fPriv"></p>
+        <button type="submit" class="btn wa" id="fWa"></button>
+        <div class="gbtns" style="margin-top:0">
+          <button type="button" class="sec" style="flex:1" id="fSms"></button>
+          <button type="button" class="sec" style="flex:1" id="fEmail"></button>
+          <button type="button" class="sec" id="fClose"></button>
+        </div>
+      </form>
+    </div>
+  </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
@@ -330,6 +377,12 @@ const UI = {
     $("foot").textContent=u.foot;
     $("qrNote").textContent=u.qrNote;
     $("shareBtn").textContent=u.share;
+    $("backLbl").textContent=u.back; $("backHint").textContent=u.backHint; $("gBack").textContent=u.back;
+    $("fTitle").textContent=u.fTitle; $("lName").textContent=u.fName+" *"; $("lOrg").textContent=u.fOrg;
+    $("lRole").textContent=u.fRole; $("lMail").textContent=u.fMail; $("lPhone").textContent=u.fPhone;
+    $("lNote").textContent=u.fNote; $("fPriv").textContent=u.fPriv; $("fWa").textContent=u.fWa;
+    $("fSms").textContent=u.fSms; $("fEmail").textContent=u.fEmail; $("fClose").textContent=u.gClose;
+    $("backBtn").hidden = !(KART.whatsapp || KART.telefonCep || KART.eposta);
     $("langGroup").setAttribute("aria-label", u.langs);
     const w=$("webLink"); w.textContent=webOf(lang); w.href=webUrl(lang); w.hidden=!webOf(lang);
 
@@ -445,6 +498,7 @@ const UI = {
     $("gWarn").textContent=u.gWarn; $("gNew").textContent=u.gNew;
     $("gAfter").textContent=u.gAfter; $("gAfter").hidden=!after;
     $("gGo").textContent=after ? u.gAgain : u.gGo; $("gClose").textContent=u.gClose;
+    $("gBack").textContent=u.back; $("gBack").hidden=!after;
   }
   function openGuide(){ guideText(false); $("guide").hidden=false; $("gGo").focus(); }
   function closeGuide(){ $("guide").hidden=true; $("vcardBtn").focus(); }
@@ -460,6 +514,37 @@ const UI = {
       const t=$("toast"); t.textContent=UI[lang].andr; t.hidden=false;
       clearTimeout(toastTimer); toastTimer=setTimeout(()=>{ t.hidden=true; },7000);
     }
+  });
+
+  // Karşılıklı bilgi: muhatap kendi bilgilerini kendi uygulamasından gönderir (sayfa hiçbir veri saklamaz)
+  function openForm(){ $("guide").hidden=true; $("fErr").hidden=true; $("form").hidden=false; $("fName").focus(); }
+  function closeForm(){ $("form").hidden=true; $("backBtn").focus(); }
+  function mesaj(){
+    const u=UI[lang], v=id=>$(id).value.trim();
+    if(!v("fName")){ $("fErr").textContent=u.fNeed; $("fErr").hidden=false; $("fName").focus(); return null; }
+    $("fErr").hidden=true;
+    const satir=[[u.fName,v("fName")],[u.fOrg,v("fOrg")],[u.fRole,v("fRole")],[u.fMail,v("fMail")],[u.fPhone,v("fPhone")],[u.fNote,v("fNote")]]
+      .filter(x=>x[1]).map(x=>x[0]+": "+x[1]);
+    return { text:[u.mHead,"",...satir].join("\n"), subj:u.mSubj+" – "+v("fName") };
+  }
+  $("backBtn").addEventListener("click",openForm);
+  $("fName").addEventListener("input",()=>{ $("fErr").hidden=true; });
+  $("gBack").addEventListener("click",openForm);
+  $("fClose").addEventListener("click",closeForm);
+  $("form").addEventListener("click",e=>{ if(e.target===$("form")) closeForm(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("form").hidden) closeForm(); });
+  $("backForm").addEventListener("submit",e=>{
+    e.preventDefault(); const m=mesaj(); if(!m) return;
+    const no=digits(KART.whatsapp||KART.telefonCep).replace("+","");
+    window.open("https://wa.me/"+no+"?text="+encodeURIComponent(m.text),"_blank","noopener");
+  });
+  $("fSms").addEventListener("click",()=>{
+    const m=mesaj(); if(!m) return;
+    location.href="sms:"+digits(KART.telefonCep||KART.whatsapp)+(isIOS?"&":"?")+"body="+encodeURIComponent(m.text);
+  });
+  $("fEmail").addEventListener("click",()=>{
+    const m=mesaj(); if(!m) return;
+    location.href="mailto:"+KART.eposta+"?subject="+encodeURIComponent(m.subj)+"&body="+encodeURIComponent(m.text);
   });
 
   render();
