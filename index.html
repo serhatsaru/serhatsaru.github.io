@@ -57,35 +57,20 @@ const KART = {
 };
 const UI = {
   tr:{ add:"Rehbere Ekle", callOfis:"Ofis", callCep:"Cep", whatsapp:"WhatsApp", email:"E-posta", linkedin:"LinkedIn",
-       qrNote:"Bu kartı açmak için kodu taratın", qrTabV:"Rehbere kaydet", qrTabL:"Kartı aç", qrNoteV:"Telefon kamerasıyla taratın; kişi doğrudan rehbere eklenebilir", share:"Bağlantıyı paylaş", copied:"Bağlantı kopyalandı",
-       map:"Haritada aç", foot:"kişisel · iletişim kartı", LA:"ADRES", langs:"Dil seçimi",
-       LT:"TELEFON", LC:"CEP", LE:"E-POSTA", LO:"OFİS", LK:"KEP", ext:"Dahili", ipLbl:"IP Tel", ofisLbl:"Ofis",
-       waMsg:"Merhaba, dijital kartvizitiniz aracılığıyla ulaşıyorum.",
-       gTitle:"Rehbere kaydetmek için", g1:"Açılan kişi ekranında aşağı kaydırın.", g2:"“Yeni Kişi Oluştur”a dokunun.",
-       gWarn:"Üstteki ✓ veya “Bitti” kişiyi kaydetmez, yalnızca ekranı kapatır.", gNew:"Yeni Kişi Oluştur",
-       gGo:"Devam", gAgain:"Tekrar dene", gClose:"Kapat", gAfter:"Kişi kaydedilmediyse tekrar deneyebilirsiniz.",
-       andr:"Dosya indirildi. Bildirimden açıp “Kişiler”i seçin.",
-       back:"Bilgilerinizi gönderin", backHint:"Size dönüş yapabilmem için", fTitle:"Bilgilerinizi gönderin", fName:"Ad Soyad", fOrg:"Kurum / Şirket", fRole:"Unvan", fMail:"E-posta", fPhone:"Telefon", fNote:"Not", fPriv:"Bilgileriniz bu sayfada saklanmaz; kendi WhatsApp, SMS veya e-posta uygulamanızdan doğrudan iletilir.", fWa:"WhatsApp ile gönder", fSms:"SMS", fEmail:"E-posta", fNeed:"Lütfen adınızı yazın.", mHead:"Merhaba, iletişim bilgilerim aşağıdadır:", mSubj:"İletişim bilgileri" },
+       qrNote:"Telefon kamerasıyla taratın; kişi doğrudan rehbere eklenebilir",
+       map:"Haritada aç", foot:"kişisel · iletişim kartı", langs:"Dil seçimi",
+       LA:"ADRES", LT:"TELEFON", LC:"CEP", LE:"E-POSTA", LO:"OFİS", LK:"KEP", ext:"Dahili", ipLbl:"IP Tel", ofisLbl:"Ofis",
+       waMsg:"Merhaba, dijital kartvizitiniz aracılığıyla ulaşıyorum." },
   en:{ add:"Add to Contacts", callOfis:"Office", callCep:"Mobile", whatsapp:"WhatsApp", email:"Email", linkedin:"LinkedIn",
-       qrNote:"Scan to open this card", qrTabV:"Save contact", qrTabL:"Open card", qrNoteV:"Scan with the phone camera to add the contact directly", share:"Share link", copied:"Link copied",
-       map:"Open in maps", foot:"personal · contact card", LA:"ADDRESS", langs:"Language",
-       LT:"PHONE", LC:"MOBILE", LE:"EMAIL", LO:"OFFICE", ext:"Ext.", ipLbl:"IP Phone", ofisLbl:"Office",
-       waMsg:"Hello, I am reaching out via your digital business card.",
-       gTitle:"To save this contact", g1:"Scroll down on the contact screen that opens.", g2:"Tap “Create New Contact”.",
-       gWarn:"The ✓ or “Done” at the top only closes the screen; it does not save the contact.", gNew:"Create New Contact",
-       gGo:"Continue", gAgain:"Try again", gClose:"Close", gAfter:"If the contact was not saved, you can try again.",
-       andr:"File downloaded. Open it from the notification and choose Contacts.",
-       back:"Share your details", backHint:"So that I can get back to you", fTitle:"Share your details", fName:"Full name", fOrg:"Organization / Company", fRole:"Title", fMail:"Email", fPhone:"Phone", fNote:"Note", fPriv:"Your details are not stored on this page; they are sent directly from your own WhatsApp, SMS or email app.", fWa:"Send via WhatsApp", fSms:"SMS", fEmail:"Email", fNeed:"Please enter your name.", mHead:"Hello, here are my contact details:", mSubj:"Contact details" },
+       qrNote:"Scan with the phone camera to add the contact directly",
+       map:"Open in maps", foot:"personal · contact card", langs:"Language",
+       LA:"ADDRESS", LT:"PHONE", LC:"MOBILE", LE:"EMAIL", LO:"OFFICE", ext:"Ext.", ipLbl:"IP Phone", ofisLbl:"Office",
+       waMsg:"Hello, I am reaching out via your digital business card." },
   pt:{ add:"Adicionar aos Contatos", callOfis:"Fixo", callCep:"Celular", whatsapp:"WhatsApp", email:"E-mail", linkedin:"LinkedIn",
-       qrNote:"Escaneie para abrir este cartão", qrTabV:"Salvar contato", qrTabL:"Abrir cartão", qrNoteV:"Escaneie com a câmera do celular para salvar o contato diretamente", share:"Compartilhar link", copied:"Link copiado",
-       map:"Abrir no mapa", foot:"cartão de contato pessoal", LA:"ENDEREÇO", langs:"Idioma",
-       LT:"TELEFONE", LC:"CELULAR", LE:"E-MAIL", LO:"ESCRITÓRIO", ext:"Ramal", ipLbl:"IP Tel", ofisLbl:"Escritório",
-       waMsg:"Olá, entro em contato por meio do seu cartão de visita digital.",
-       gTitle:"Para salvar o contato", g1:"Role para baixo na tela de contato que abrir.", g2:"Toque em “Criar Novo Contato”.",
-       gWarn:"O ✓ ou “OK” no topo apenas fecha a tela; não salva o contato.", gNew:"Criar Novo Contato",
-       gGo:"Continuar", gAgain:"Tentar novamente", gClose:"Fechar", gAfter:"Se o contato não foi salvo, você pode tentar novamente.",
-       andr:"Arquivo baixado. Abra pela notificação e escolha Contatos.",
-       back:"Envie seus dados", backHint:"Para que eu possa retornar o contato", fTitle:"Envie seus dados", fName:"Nome completo", fOrg:"Instituição / Empresa", fRole:"Cargo", fMail:"E-mail", fPhone:"Telefone", fNote:"Observação", fPriv:"Seus dados não são armazenados nesta página; são enviados diretamente pelo seu WhatsApp, SMS ou e-mail.", fWa:"Enviar por WhatsApp", fSms:"SMS", fEmail:"E-mail", fNeed:"Por favor, informe seu nome.", mHead:"Olá, seguem meus dados de contato:", mSubj:"Dados de contato" },
+       qrNote:"Escaneie com a câmera do celular para salvar o contato diretamente",
+       map:"Abrir no mapa", foot:"cartão de contato pessoal", langs:"Idioma",
+       LA:"ENDEREÇO", LT:"TELEFONE", LC:"CELULAR", LE:"E-MAIL", LO:"ESCRITÓRIO", ext:"Ramal", ipLbl:"IP Tel", ofisLbl:"Escritório",
+       waMsg:"Olá, entro em contato por meio do seu cartão de visita digital." },
 };
 </script>
 
@@ -114,13 +99,11 @@ const UI = {
   }
   .lang{
     position:absolute;top:16px;right:16px;display:flex;
-    border:1px solid var(--line);border-radius:999px;overflow:hidden;
-    font-size:11px;background:#fff;
+    border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:11px;background:#fff;
   }
   .lang button{
     border:0;background:transparent;color:var(--ink);
     padding:6px 11px;cursor:pointer;font:inherit;font-weight:600;letter-spacing:.03em;
-    transition:background .15s ease,color .15s ease;
   }
   .lang button + button{border-left:1px solid var(--line);}
   .lang button[aria-pressed="true"]{background:var(--ink-strong);color:#fff;}
@@ -136,16 +119,29 @@ const UI = {
     font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:15px;
     font-style:italic;color:var(--ink);margin-bottom:20px;
   }
-  .org{
-    border-top:1px solid var(--line);padding-top:16px;margin-bottom:14px;
-  }
+  .org{border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px;}
   .org b{display:block;font-size:13px;font-weight:600;color:var(--ink-strong);line-height:1.35;}
   .org span{display:block;font-size:12.5px;color:var(--gold-deep);font-weight:600;margin-top:2px;}
 
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
+    border:1px solid var(--ink-strong);background:var(--ink-strong);color:#fff;
+    font-family:"Source Sans 3",sans-serif;font-size:15px;font-weight:600;
+    padding:13px;border-radius:4px;cursor:pointer;text-decoration:none;
+  }
+  .btn:hover{opacity:.92;}
+
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;}
+  .mini{
+    flex:1 1 84px;display:flex;align-items:center;justify-content:center;
+    border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink-strong);
+    padding:11px 4px;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;
+  }
+  .mini:hover{border-color:var(--gold);color:var(--gold-deep);}
+
   .info{
     text-align:left;font-size:12px;line-height:1.4;color:var(--ink-strong);
-    border-top:1px solid var(--line);padding-top:16px;margin-top:20px;
-    display:grid;gap:8px;
+    border-top:1px solid var(--line);padding-top:16px;margin-top:20px;display:grid;gap:8px;
   }
   .irow{display:flex;gap:12px;}
   .irow i{
@@ -155,109 +151,26 @@ const UI = {
   .irow > :last-child{min-width:0;overflow-wrap:anywhere;}
   .info a{color:inherit;text-decoration:none;}
   .info a:hover{color:var(--gold-deep);}
-  .info a:hover .maplbl,.info a:focus-visible .maplbl{text-decoration:underline;}
   .info small{font-size:11px;color:var(--ink);}
   .maplbl{display:block;margin-top:3px;font-size:11px;font-weight:600;color:var(--gold-deep);}
 
-  .btn{
-    display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
-    border:1px solid var(--ink-strong);background:var(--ink-strong);color:#fff;
-    font-family:"Source Sans 3",sans-serif;font-size:15px;font-weight:600;
-    padding:13px;border-radius:4px;cursor:pointer;text-decoration:none;
-    transition:transform .12s ease, opacity .15s ease;
-  }
-  .btn:hover{transform:translateY(-1px);opacity:.92;}
-  .btn:active{transform:translateY(0);}
-
-  .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;}
-  .mini{
-    flex:1 1 84px;
-    display:flex;align-items:center;justify-content:center;
-    border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink-strong);
-    padding:11px 4px;font-size:12px;font-weight:600;text-decoration:none;cursor:pointer;
-    white-space:nowrap;
-    transition:border-color .15s ease, color .15s ease;
-  }
-  .mini:hover{border-color:var(--gold);color:var(--gold-deep);}
-
   a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
 
-  .qrwrap{margin-top:20px;border-top:1px dashed var(--line);padding-top:18px;text-align:center;}
-  #qr{display:inline-block;padding:10px;background:#fff;border:1px solid var(--line);border-radius:4px;}
-  #qr svg{display:block;width:180px;height:180px;}
-  #qr.v svg{width:220px;height:220px;}
-  #qr{cursor:zoom-in;}
-  .qrbig{position:fixed;inset:0;background:#fff;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;cursor:zoom-out;}
+  .qrwrap{margin-top:20px;border-top:1px dashed var(--line);padding-top:18px;}
+  #qr{display:inline-block;padding:10px;background:#fff;border:1px solid var(--line);border-radius:4px;cursor:zoom-in;}
+  #qr svg{display:block;width:220px;height:220px;}
+  .qrnote{font-size:11px;color:var(--ink);margin-top:10px;letter-spacing:.04em;}
+
+  .qrbig{position:fixed;inset:0;background:#fff;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;cursor:zoom-out;}
   .qrbig[hidden]{display:none;}
   .qrbig svg{width:min(88vw,62vh,420px);height:min(88vw,62vh,420px);display:block;}
   .qrbig b{font-family:"Source Serif 4",Georgia,serif;font-size:22px;color:var(--ink-strong);}
-  .qrbig span{font-size:13px;color:var(--ink);text-align:center;max-width:320px;}
-  .qrtabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-bottom:12px;font-size:12px;}
-  .qrtabs button{border:0;background:#fff;color:var(--ink);font:inherit;font-weight:600;padding:7px 14px;cursor:pointer;}
-  .qrtabs button+button{border-left:1px solid var(--line);}
-  .qrtabs button[aria-pressed="true"]{background:var(--ink-strong);color:#fff;}
-  .qrnote{font-size:11px;color:var(--ink);margin-top:10px;letter-spacing:.04em;}
-  .share{
-    margin-top:10px;border:1px solid var(--line);background:#fff;color:var(--ink-strong);
-    font:inherit;font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;
-  }
-  .share:hover{border-color:var(--gold);color:var(--gold-deep);}
 
   .web{display:inline-block;margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.05em;color:var(--gold-deep);text-decoration:none;}
   .web:hover{text-decoration:underline;}
-  .foot{
-    margin-top:18px;font-size:10px;font-weight:600;letter-spacing:.16em;
-    text-transform:uppercase;color:var(--ink-soft);
-  }
-  /* Rehber yönlendirme penceresi (iPhone) ve bildirim (Android) */
-  .guide{position:fixed;inset:0;background:rgba(30,32,34,.55);display:flex;align-items:flex-end;justify-content:center;padding:16px;z-index:10;}
-  .guide[hidden]{display:none;}
-  .gbox{width:100%;max-width:380px;background:#fff;border-radius:10px;padding:22px 20px 18px;text-align:left;box-shadow:0 20px 48px -20px rgba(0,0,0,.5);}
-  .gbox h2{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:var(--ink-strong);margin-bottom:14px;}
-  .mock{border:1px solid var(--line);border-radius:8px;padding:10px 12px 12px;margin-bottom:14px;background:#FAFAF9;font-size:11px;}
-  .mock .bar{display:flex;justify-content:flex-end;margin-bottom:8px;}
-  .mock .tick{width:24px;height:24px;border-radius:50%;background:#E4E4E2;display:flex;align-items:center;justify-content:center;font-size:13px;color:#999;position:relative;}
-  .mock .tick::after{content:"";position:absolute;left:3px;right:3px;top:50%;height:2px;background:#C0392B;transform:rotate(-45deg);}
-  .mock .ln{height:7px;border-radius:4px;background:#E4E4E2;margin:6px auto;}
-  .mock .new{margin-top:12px;padding:8px;border-radius:6px;background:#fff;border:2px solid var(--gold);color:#0A64D8;font-weight:600;text-align:center;font-size:12px;}
-  .mock .arr{text-align:center;color:var(--gold-deep);font-size:14px;line-height:1;margin-top:6px;}
-  .gbox ol{padding-left:20px;font-size:14px;line-height:1.45;color:var(--ink-strong);}
-  .gbox ol li+li{margin-top:4px;}
-  .gwarn{margin-top:10px;font-size:12.5px;line-height:1.4;color:#8A3A2E;background:#FBF1EF;border-radius:6px;padding:8px 10px;}
-  .gafter{margin-top:10px;font-size:12.5px;color:var(--ink);}
-  .gbtns{display:flex;gap:8px;margin-top:16px;}
-  .gbtns .btn{flex:1;}
-  .gbtns .sec{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-strong);font:inherit;font-size:14px;font-weight:600;padding:12px 16px;border-radius:4px;cursor:pointer;}
-  .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);background:var(--ink-strong);color:#fff;font-size:13px;line-height:1.4;padding:10px 14px;border-radius:6px;z-index:11;text-align:center;}
-  .toast[hidden]{display:none;}
-  .back{
-    display:flex;flex-direction:column;align-items:center;width:100%;margin-top:9px;
-    border:1px solid var(--gold);background:#FFFBF2;color:var(--gold-deep);border-radius:4px;
-    padding:9px 8px;cursor:pointer;font:inherit;font-size:14px;font-weight:600;
-  }
-  .back[hidden]{display:none;}
-  .back small{font-size:11px;font-weight:500;color:var(--ink);margin-top:1px;}
-  .back:hover{background:#FDF4E0;}
-  .gbox form{display:grid;gap:9px;}
-  .gbox label{display:grid;gap:3px;font-size:11.5px;font-weight:600;color:var(--ink);letter-spacing:.02em;}
-  .gbox input,.gbox textarea{font:inherit;font-size:16px;font-weight:400;color:var(--ink-strong);border:1px solid var(--line);border-radius:4px;padding:8px 10px;width:100%;}
-  .gbox textarea{min-height:56px;resize:vertical;}
-  .gbox input:focus,.gbox textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold);}
-  .gbox .two{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
-  .fpriv{font-size:11.5px;line-height:1.4;color:var(--ink);margin-top:2px;}
-  .ferr{font-size:12.5px;color:#8A3A2E;}
-  .gbox .scroll{max-height:calc(100dvh - 64px);overflow-y:auto;}
-  .wa{background:#1F7A4D;border-color:#1F7A4D;}
-  @keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(200,153,46,.0);}50%{box-shadow:0 0 0 6px rgba(200,153,46,.35);}}
-  .btn.nudge{animation:nudge 1.4s ease-in-out 3;}
-  @media (prefers-reduced-motion:reduce){.btn.nudge{animation:none;}}
-
+  .foot{margin-top:18px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);}
   @media (max-width:360px){ .card{padding:26px 18px 22px;} .name{font-size:25px;} }
-  @media (prefers-reduced-motion:reduce){.btn:hover{transform:none;}}
-  @media print{
-    body{background:#fff;padding:0;} .card{box-shadow:none;}
-    .lang,.share,#vcardBtn,.guide,.toast,.back,.qrtabs,.qrbig{display:none;}
-  }
+  @media print{ body{background:#fff;padding:0;} .card{box-shadow:none;} .lang,#vcardBtn,.qrbig{display:none;} }
 </style>
 </head>
 <body>
@@ -288,87 +201,38 @@ const UI = {
 
     <button type="button" class="btn" id="vcardBtn"><span aria-hidden="true">&#8595;</span> <span id="addLbl"></span></button>
     <div class="row" id="actions"></div>
-    <button type="button" class="back" id="backBtn"><span id="backLbl"></span><small id="backHint"></small></button>
 
     <div class="info" id="info"></div>
 
-    <div class="qrwrap" id="qrwrap">
-      <div class="qrtabs" role="group" id="qrTabs">
-        <button type="button" data-mode="v" aria-pressed="true" id="qrTabV"></button>
-        <button type="button" data-mode="l" aria-pressed="false" id="qrTabL"></button>
-      </div>
-      <div><div id="qr" role="img"></div></div>
+    <div class="qrwrap">
+      <div id="qr" role="img"></div>
       <div class="qrnote" id="qrNote"></div>
-      <button type="button" class="share" id="shareBtn"></button>
     </div>
 
     <a class="web" id="webLink" target="_blank" rel="noopener"></a>
     <div class="foot" id="foot"></div>
   </main>
 
-  <div class="guide" id="guide" hidden role="dialog" aria-modal="true" aria-labelledby="gTitle">
-    <div class="gbox">
-      <h2 id="gTitle"></h2>
-      <div class="mock" aria-hidden="true">
-        <div class="bar"><span class="tick">✓</span></div>
-        <div class="ln" style="width:46%"></div>
-        <div class="ln" style="width:70%"></div>
-        <div class="ln" style="width:58%"></div>
-        <div class="arr">↓</div>
-        <div class="new" id="gNew"></div>
-      </div>
-      <ol><li id="g1"></li><li id="g2"></li></ol>
-      <p class="gwarn" id="gWarn"></p>
-      <p class="gafter" id="gAfter" hidden></p>
-      <button type="button" class="back" id="gBack" hidden></button>
-      <div class="gbtns">
-        <button type="button" class="btn" id="gGo"></button>
-        <button type="button" class="sec" id="gClose"></button>
-      </div>
-    </div>
-  </div>
-  <div class="toast" id="toast" role="status" hidden></div>
-  <div class="qrbig" id="qrBig" hidden role="dialog" aria-modal="true"><b id="qrBigName"></b><div id="qrBigCode"></div><span id="qrBigNote"></span></div>
-
-  <div class="guide" id="form" hidden role="dialog" aria-modal="true" aria-labelledby="fTitle">
-    <div class="gbox scroll">
-      <h2 id="fTitle"></h2>
-      <form id="backForm" novalidate>
-        <label><span id="lName"></span><input id="fName" autocomplete="name" required></label>
-        <label><span id="lOrg"></span><input id="fOrg" autocomplete="organization"></label>
-        <label><span id="lRole"></span><input id="fRole" autocomplete="organization-title"></label>
-        <div class="two">
-          <label><span id="lMail"></span><input id="fMail" type="email" autocomplete="email" inputmode="email"></label>
-          <label><span id="lPhone"></span><input id="fPhone" type="tel" autocomplete="tel" inputmode="tel"></label>
-        </div>
-        <label><span id="lNote"></span><textarea id="fNote"></textarea></label>
-        <p class="ferr" id="fErr" hidden></p>
-        <p class="fpriv" id="fPriv"></p>
-        <button type="submit" class="btn wa" id="fWa"></button>
-        <div class="gbtns" style="margin-top:0">
-          <button type="button" class="sec" style="flex:1" id="fSms"></button>
-          <button type="button" class="sec" style="flex:1" id="fEmail"></button>
-          <button type="button" class="sec" id="fClose"></button>
-        </div>
-      </form>
-    </div>
-  </div>
+  <div class="qrbig" id="qrBig" hidden role="dialog" aria-modal="true"><b id="qrBigName"></b><div id="qrBigCode"></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
   const $ = id => document.getElementById(id);
   const LANGS = ["tr","en","pt"];
   const A = KART.adres;
-  const adresMetni = [A.sokak, [A.semt, A.sehir].filter(Boolean).join(" - "), [A.posta.replace("-","\u2011"), A.eyalet].filter(Boolean).join(" ") + (A.ulke ? ", " + A.ulke : "")].filter(Boolean).join(" · ");
   const digits = s => String(s).replace(/[^\d+]/g,"");
+  const esc = s => String(s).replace(/([,;\\])/g,"\\$1").replace(/\r?\n/g,"\\n");
+  const adresMetni = [A.sokak, [A.semt, A.sehir].filter(Boolean).join(" - "),
+    [A.posta.replace("-","‑"), A.eyalet].filter(Boolean).join(" ") + (A.ulke ? ", " + A.ulke : "")].filter(Boolean).join(" · ");
+  const haritaUrl = "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([A.sokak,A.semt,A.sehir,A.eyalet,A.posta,"Brasil"].filter(Boolean).join(", "));
   const webOf = l => (KART.web && KART.web[l]) || "";
   const webUrl = l => webOf(l) ? "https://" + webOf(l).replace(/^https?:\/\//,"") : "";
-  const baseUrl = location.origin + location.pathname;
+  const cardUrl = () => location.origin + location.pathname + "?lang=" + lang;
   // Virgül = kısa bekleme; telefon dahiliyi kendisi tuşlar
   const ofisTel = digits(KART.telefonOfis) + (KART.dahili ? "," + KART.dahili : "");
   const waAyni = KART.whatsapp && KART.telefonCep && digits(KART.whatsapp) === digits(KART.telefonCep);
 
-  // Dil önceliği: ?lang= parametresi > son seçim > tarayıcı dili > EN
+  // Dil önceliği: ?lang= > son seçim > tarayıcı dili > EN
   function initialLang(){
     const p = new URLSearchParams(location.search).get("lang");
     if (LANGS.includes(p)) return p;
@@ -377,159 +241,104 @@ const UI = {
     return nav.find(x => LANGS.includes(x)) || "en";
   }
   let lang = initialLang();
-  let shareTimer = null;
-  // QR modu: "v" = kişi bilgisi doğrudan QR içinde (rehbere kaydet), "l" = kart bağlantısı
-  let qrMode = "v";
-  try { const m=localStorage.getItem("kartQr"); if(m==="v"||m==="l") qrMode=m; } catch(e){}
-
-  function cardUrl(){ return baseUrl + "?lang=" + lang; }
 
   function render(){
     const d=KART[lang], u=UI[lang];
     document.documentElement.lang=lang;
-    $("ad").textContent=d.ad;
-    $("unvan").textContent=d.unvan;
-    $("kurum").textContent=d.kurum;
-    $("birim").textContent=d.birim;
-    renderInfo(u);
-    $("addLbl").textContent=u.add;
-    $("foot").textContent=u.foot;
-    $("qrTabV").textContent=u.qrTabV; $("qrTabL").textContent=u.qrTabL;
-    $("shareBtn").textContent=u.share;
-    $("backLbl").textContent=u.back; $("backHint").textContent=u.backHint; $("gBack").textContent=u.back;
-    $("fTitle").textContent=u.fTitle; $("lName").textContent=u.fName+" *"; $("lOrg").textContent=u.fOrg;
-    $("lRole").textContent=u.fRole; $("lMail").textContent=u.fMail; $("lPhone").textContent=u.fPhone;
-    $("lNote").textContent=u.fNote; $("fPriv").textContent=u.fPriv; $("fWa").textContent=u.fWa;
-    $("fSms").textContent=u.fSms; $("fEmail").textContent=u.fEmail; $("fClose").textContent=u.gClose;
-    $("backBtn").hidden = !(KART.whatsapp || KART.telefonCep || KART.eposta);
+    $("ad").textContent=d.ad; $("unvan").textContent=d.unvan;
+    $("kurum").textContent=d.kurum; $("birim").textContent=d.birim;
+    $("addLbl").textContent=u.add; $("foot").textContent=u.foot; $("qrNote").textContent=u.qrNote;
     $("langGroup").setAttribute("aria-label", u.langs);
     const w=$("webLink"); w.textContent=webOf(lang); w.href=webUrl(lang); w.hidden=!webOf(lang);
+    document.querySelectorAll("#langGroup button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.lang===lang)));
 
-    const items=[
+    const act=$("actions"); act.innerHTML="";
+    [
       KART.telefonOfis && {t:u.callOfis, href:"tel:"+ofisTel},
       KART.telefonCep  && {t:u.callCep,  href:"tel:"+digits(KART.telefonCep)},
       KART.whatsapp    && {t:u.whatsapp, href:"https://wa.me/"+digits(KART.whatsapp).replace("+","")+"?text="+encodeURIComponent(u.waMsg), ext:true},
       KART.eposta      && {t:u.email,    href:"mailto:"+KART.eposta},
       KART.linkedin    && {t:u.linkedin, href:KART.linkedin, ext:true},
-    ].filter(Boolean);
-    const act=$("actions"); act.innerHTML="";
-    items.forEach(i=>{
-      const a=document.createElement("a");
-      a.className="mini";a.textContent=i.t;a.href=i.href;
+    ].filter(Boolean).forEach(i=>{
+      const a=document.createElement("a"); a.className="mini"; a.textContent=i.t; a.href=i.href;
       if(i.ext){a.target="_blank";a.rel="noopener";}
       act.appendChild(a);
     });
 
-    document.querySelectorAll("#langGroup button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.lang===lang)));
-    drawQR();
-  }
-
-  // Görünür iletişim satırları (etiket + bağlantı)
-  function renderInfo(u){
     const box=$("info"); box.innerHTML="";
     const row=(label, href, text, note, ext)=>{
       const r=document.createElement("div"); r.className="irow";
       const i=document.createElement("i"); i.textContent=label; r.appendChild(i);
-      const a=document.createElement("a"); a.href=href;
-      if(ext){a.target="_blank";a.rel="noopener";}
-      const s=document.createElement("span"); s.textContent=text; a.appendChild(s);
-      if(note){ a.appendChild(document.createTextNode(" ")); const sm=document.createElement("small"); sm.textContent=note; a.appendChild(sm); }
+      const a=document.createElement("a"); a.href=href; if(ext){a.target="_blank";a.rel="noopener";}
+      a.appendChild(document.createTextNode(text));
+      if(note){ const sm=document.createElement("small"); sm.textContent=" "+note; a.appendChild(sm); }
       r.appendChild(a); box.appendChild(r); return a;
     };
-    const ad=row(u.LA, "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([A.sokak,A.semt,A.sehir,A.eyalet,A.posta,"Brasil"].filter(Boolean).join(", ")), adresMetni, "", true);
-    const m=document.createElement("span"); m.className="maplbl"; m.textContent=u.map+" ↗"; ad.appendChild(m);
+    const m=document.createElement("span"); m.className="maplbl"; m.textContent=u.map+" ↗";
+    row(u.LA, haritaUrl, adresMetni, "", true).appendChild(m);
     if(KART.telefonOfis) row(u.LT, "tel:"+ofisTel, KART.telefonOfis, KART.dahili ? "("+u.ext+" "+KART.dahili+")" : "");
     if(KART.telefonCep)  row(u.LC, "tel:"+digits(KART.telefonCep), KART.telefonCep, waAyni ? "· WhatsApp" : "");
     if(KART.eposta)      row(u.LE, "mailto:"+KART.eposta, KART.eposta);
     if(KART.epostaOfis)  row(u.LO, "mailto:"+KART.epostaOfis, KART.epostaOfis);
     if(KART.kep && lang==="tr") row(u.LK, "mailto:"+KART.kep, KART.kep);
+
+    drawQR();
   }
 
-  // QR'a gömülen kısa kişi kaydı: kamera "Kişi ekle" seçeneğini doğrudan sunar.
-  // QR'ın taranabilir kalması için yalnız temel alanlar; kart bağlantısı URL olarak eklenir.
-  function qrVcard(){
-    const d=KART[lang];
-    const parts=d.ad.trim().split(/\s+/); const family=parts.pop(); const given=parts.join(" ");
-    const esc = s => String(s).replace(/([,;\\])/g,"\\$1");
-    return [
+  // QR: kısa kişi kaydı içerir; kamera "Kişi ekle" seçeneğini doğrudan sunar.
+  // Taranabilir kalması için yalnız temel alanlar; tam bilgi için kart bağlantısı URL olarak eklenir.
+  function drawQR(){
+    const box=$("qr");
+    if (typeof qrcode === "undefined") { box.parentNode.hidden = true; return; }
+    const d=KART[lang], parts=d.ad.trim().split(/\s+/), family=parts.pop(), given=parts.join(" ");
+    const text=[
       "BEGIN:VCARD","VERSION:3.0",
-      `N:${esc(family)};${esc(given)}`,
-      `FN:${esc(d.ad)}`,
-      `ORG:${esc(d.kurum)};${esc(d.birim)}`,
-      `TITLE:${esc(d.unvan)}`,
+      `N:${esc(family)};${esc(given)}`, `FN:${esc(d.ad)}`,
+      `ORG:${esc(d.kurum)};${esc(d.birim)}`, `TITLE:${esc(d.unvan)}`,
       KART.telefonCep  && `TEL;TYPE=CELL:${digits(KART.telefonCep)}`,
       KART.telefonOfis && `TEL;TYPE=WORK:${ofisTel}`,
       KART.eposta      && `EMAIL;TYPE=WORK:${KART.eposta}`,
       `URL:${cardUrl()}`,
       "END:VCARD",
     ].filter(Boolean).join("\n");
-  }
-  function drawQR(){
-    const box=$("qr"), u=UI[lang];
-    document.querySelectorAll("#qrTabs button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.mode===qrMode)));
-    $("qrNote").textContent = qrMode==="v" ? u.qrNoteV : u.qrNote;
-    if (typeof qrcode === "undefined") { box.hidden = true; $("qrTabs").hidden = true; return; }
     qrcode.stringToBytes = qrcode.stringToBytesFuncs["UTF-8"];
-    const text = qrMode==="v" ? qrVcard() : cardUrl()+"&k=qr";
-    const q = qrcode(0, qrMode==="v" ? "L" : "M"); q.addData(text, "Byte"); q.make();
+    const q = qrcode(0, "L"); q.addData(text, "Byte"); q.make();
     box.innerHTML = q.createSvgTag({cellSize:4, margin:0, scalable:true})
       .replace(/fill="black"/g,'fill="#2E3033"').replace(/fill="white"/g,'fill="#ffffff"');
-    box.className = qrMode;
-    box.setAttribute("aria-label", qrMode==="v" ? u.qrTabV : u.qrTabL);
+    box.setAttribute("aria-label", UI[lang].add);
   }
-  // QR'a dokununca tam ekran; adres #qr ile biterse doğrudan tam ekran açılır (ana ekrana eklenebilir)
+
+  // QR'a dokununca tam ekran; adres #qr ile biterse doğrudan tam ekran açılır
   function openBig(){
     if(!$("qr").innerHTML) return;
-    $("qrBigCode").innerHTML=$("qr").innerHTML; $("qrBigName").textContent=KART[lang].ad;
-    $("qrBigNote").textContent=$("qrNote").textContent; $("qrBig").hidden=false;
+    $("qrBigCode").innerHTML=$("qr").innerHTML; $("qrBigName").textContent=KART[lang].ad; $("qrBig").hidden=false;
   }
   $("qr").addEventListener("click",openBig);
   $("qrBig").addEventListener("click",()=>{ $("qrBig").hidden=true; });
   document.addEventListener("keydown",e=>{ if(e.key==="Escape") $("qrBig").hidden=true; });
-  document.querySelectorAll("#qrTabs button").forEach(b=>b.addEventListener("click",()=>{
-    qrMode=b.dataset.mode; try{ localStorage.setItem("kartQr", qrMode); }catch(e){} drawQR();
+
+  document.querySelectorAll("#langGroup button").forEach(b=>b.addEventListener("click",()=>{
+    lang=b.dataset.lang;
+    try { localStorage.setItem("kartLang", lang); } catch(e){}
+    try { history.replaceState(null, "", "?lang="+lang + location.hash); } catch(e){}
+    render();
   }));
 
-  function setLang(l){
-    if (!LANGS.includes(l)) return;
-    lang=l;
-    try { localStorage.setItem("kartLang", l); } catch(e){}
-    try { history.replaceState(null, "", "?lang="+l + location.hash); } catch(e){}
-    render();
-  }
-  document.querySelectorAll("#langGroup button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
-
-  $("shareBtn").addEventListener("click", async ()=>{
-    const d=KART[lang], url=cardUrl();
-    if (navigator.share) {
-      try { await navigator.share({title:d.ad + " – " + d.unvan, url}); return; }
-      catch(e){ if (e && e.name === "AbortError") return; }
-    }
-    try { await navigator.clipboard.writeText(url); }
-    catch(e){ window.prompt(UI[lang].share, url); return; }
-    const b=$("shareBtn"); b.textContent=UI[lang].copied;
-    clearTimeout(shareTimer); shareTimer=setTimeout(()=>{ b.textContent=UI[lang].share; },2000);
-  });
-
-  function indir(){
+  // Tam rehber kaydı (.vcf): adres, ofis e-postası, IP Tel ve KEP dahil
+  $("vcardBtn").addEventListener("click",()=>{
     const d=KART[lang], u=UI[lang];
-    let g=0; const item=()=>"item"+(++g)+".";   // iPhone özel etiketleri için grup öneki
-    const etiketli=(prop,label)=>{ const p=item(); return [p+prop, p+"X-ABLabel:"+label]; };
-    const parts=d.ad.trim().split(/\s+/);
-    const family=parts.pop(); const given=parts.join(" ");
-    const esc = s => String(s).replace(/([,;\\])/g,"\\$1").replace(/\r?\n/g,"\\n");
+    let g=0; const etiketli=(prop,label)=>{ const p="item"+(++g)+"."; return [p+prop, p+"X-ABLabel:"+label]; };
+    const parts=d.ad.trim().split(/\s+/), family=parts.pop(), given=parts.join(" ");
     const v=[
       "BEGIN:VCARD","VERSION:3.0",
-      `N:${esc(family)};${esc(given)};;;`,
-      `FN:${esc(d.ad)}`,
-      `ORG:${esc(d.kurum)};${esc(d.birim)}`,
-      `TITLE:${esc(d.unvan)}`,
+      `N:${esc(family)};${esc(given)};;;`, `FN:${esc(d.ad)}`,
+      `ORG:${esc(d.kurum)};${esc(d.birim)}`, `TITLE:${esc(d.unvan)}`,
       KART.telefonOfis && `TEL;TYPE=WORK,VOICE:${ofisTel}`,
       ...(KART.telefonCep ? (waAyni ? etiketli(`TEL;TYPE=CELL,VOICE:${digits(KART.telefonCep)}`,"WhatsApp")
                                      : [`TEL;TYPE=CELL,VOICE:${digits(KART.telefonCep)}`]) : []),
       ...(KART.whatsapp && !waAyni ? etiketli(`TEL;TYPE=CELL:${digits(KART.whatsapp)}`,"WhatsApp") : []),
       ...(KART.ipTel||[]).flatMap(t=>etiketli(`TEL;TYPE=WORK:${digits(t)}`, u.ipLbl)),
-      KART.eposta   && `EMAIL;TYPE=INTERNET,WORK,PREF:${KART.eposta}`,
+      KART.eposta && `EMAIL;TYPE=INTERNET,WORK,PREF:${KART.eposta}`,
       ...(KART.epostaOfis ? etiketli(`EMAIL;TYPE=INTERNET,WORK:${KART.epostaOfis}`, u.ofisLbl) : []),
       ...(KART.kep && lang==="tr" ? etiketli(`EMAIL;TYPE=INTERNET:${KART.kep}`, "KEP") : []),
       webUrl(lang)  && `URL;TYPE=WORK:${webUrl(lang)}`,
@@ -538,74 +347,13 @@ const UI = {
       "END:VCARD",
     ].filter(Boolean).join("\r\n") + "\r\n";
     const url=URL.createObjectURL(new Blob([v],{type:"text/vcard;charset=utf-8"}));
-    const a=document.createElement("a");
-    a.href=url;a.download=d.ad.replace(/\s+/g,"_")+".vcf";
-    document.body.appendChild(a);a.click();a.remove();
+    const a=document.createElement("a"); a.href=url; a.download=d.ad.replace(/\s+/g,"_")+".vcf";
+    document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 1500);
-  }
-
-  // iPhone/iPad: kişi ekranındaki ✓/Bitti kaydetmez; önce kısa yönlendirme gösterilir.
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
-  const isAndroid = /Android/i.test(navigator.userAgent);
-  let toastTimer=null;
-  function guideText(after){
-    const u=UI[lang];
-    $("gTitle").textContent=u.gTitle; $("g1").textContent=u.g1; $("g2").textContent=u.g2;
-    $("gWarn").textContent=u.gWarn; $("gNew").textContent=u.gNew;
-    $("gAfter").textContent=u.gAfter; $("gAfter").hidden=!after;
-    $("gGo").textContent=after ? u.gAgain : u.gGo; $("gClose").textContent=u.gClose;
-    $("gBack").textContent=u.back; $("gBack").hidden=!after;
-  }
-  function openGuide(){ guideText(false); $("guide").hidden=false; $("gGo").focus(); }
-  function closeGuide(){ $("guide").hidden=true; $("vcardBtn").focus(); }
-  $("gGo").addEventListener("click",()=>{ indir(); guideText(true); });
-  $("gClose").addEventListener("click",closeGuide);
-  $("guide").addEventListener("click",e=>{ if(e.target===$("guide")) closeGuide(); });
-  document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("guide").hidden) closeGuide(); });
-
-  $("vcardBtn").addEventListener("click",()=>{
-    if (isIOS) { openGuide(); return; }
-    indir();
-    if (isAndroid) {
-      const t=$("toast"); t.textContent=UI[lang].andr; t.hidden=false;
-      clearTimeout(toastTimer); toastTimer=setTimeout(()=>{ t.hidden=true; },7000);
-    }
-  });
-
-  // Karşılıklı bilgi: muhatap kendi bilgilerini kendi uygulamasından gönderir (sayfa hiçbir veri saklamaz)
-  function openForm(){ $("guide").hidden=true; $("fErr").hidden=true; $("form").hidden=false; $("fName").focus(); }
-  function closeForm(){ $("form").hidden=true; $("backBtn").focus(); }
-  function mesaj(){
-    const u=UI[lang], v=id=>$(id).value.trim();
-    if(!v("fName")){ $("fErr").textContent=u.fNeed; $("fErr").hidden=false; $("fName").focus(); return null; }
-    $("fErr").hidden=true;
-    const satir=[[u.fName,v("fName")],[u.fOrg,v("fOrg")],[u.fRole,v("fRole")],[u.fMail,v("fMail")],[u.fPhone,v("fPhone")],[u.fNote,v("fNote")]]
-      .filter(x=>x[1]).map(x=>x[0]+": "+x[1]);
-    return { text:[u.mHead,"",...satir].join("\n"), subj:u.mSubj+" – "+v("fName") };
-  }
-  $("backBtn").addEventListener("click",openForm);
-  $("fName").addEventListener("input",()=>{ $("fErr").hidden=true; });
-  $("gBack").addEventListener("click",openForm);
-  $("fClose").addEventListener("click",closeForm);
-  $("form").addEventListener("click",e=>{ if(e.target===$("form")) closeForm(); });
-  document.addEventListener("keydown",e=>{ if(e.key==="Escape" && !$("form").hidden) closeForm(); });
-  $("backForm").addEventListener("submit",e=>{
-    e.preventDefault(); const m=mesaj(); if(!m) return;
-    const no=digits(KART.whatsapp||KART.telefonCep).replace("+","");
-    window.open("https://wa.me/"+no+"?text="+encodeURIComponent(m.text),"_blank","noopener");
-  });
-  $("fSms").addEventListener("click",()=>{
-    const m=mesaj(); if(!m) return;
-    location.href="sms:"+digits(KART.telefonCep||KART.whatsapp)+(isIOS?"&":"?")+"body="+encodeURIComponent(m.text);
-  });
-  $("fEmail").addEventListener("click",()=>{
-    const m=mesaj(); if(!m) return;
-    location.href="mailto:"+KART.eposta+"?subject="+encodeURIComponent(m.subj)+"&body="+encodeURIComponent(m.text);
   });
 
   render();
   if (location.hash==="#qr") openBig();
-  if (new URLSearchParams(location.search).get("k")==="qr") $("vcardBtn").classList.add("nudge");
 </script>
 
 <!-- =============================================================
