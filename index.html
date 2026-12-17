@@ -333,7 +333,8 @@ const UI = {
       "BEGIN:VCARD","VERSION:3.0",
       `N:${esc(family)};${esc(given)};;;`, `FN:${esc(d.ad)}`,
       `ORG:${esc(d.kurum)};${esc(d.birim)}`, `TITLE:${esc(d.unvan)}`,
-      KART.telefonOfis && `TEL;TYPE=WORK,VOICE:${ofisTel}`,
+      ...(KART.telefonOfis ? (KART.dahili ? etiketli(`TEL;TYPE=WORK,VOICE:${ofisTel}`, `${u.ofisLbl} (${u.ext} ${KART.dahili})`)
+                                          : [`TEL;TYPE=WORK,VOICE:${ofisTel}`]) : []),
       ...(KART.telefonCep ? (waAyni ? etiketli(`TEL;TYPE=CELL,VOICE:${digits(KART.telefonCep)}`,"WhatsApp")
                                      : [`TEL;TYPE=CELL,VOICE:${digits(KART.telefonCep)}`]) : []),
       ...(KART.whatsapp && !waAyni ? etiketli(`TEL;TYPE=CELL:${digits(KART.whatsapp)}`,"WhatsApp") : []),
