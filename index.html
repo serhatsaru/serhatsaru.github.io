@@ -19,7 +19,7 @@
 <script>
 const KART = {
   telefonOfis: "+55 11 3065 0300",
-  dahili:      "307",                 // ofis aranınca otomatik tuşlanır
+  dahili:      "307",                 // yalnız yazıda gösterilir, aramada tuşlanmaz
   telefonCep:  "+55 11 92058 4455",
   whatsapp:    "+55 11 92058 4455",   // cep ile aynıysa rehberde cep "WhatsApp" etiketiyle kaydedilir
   ipTel:       ["+90 312 204 83 30", "+90 312 204 83 31"],  // yalnız rehber kaydına girer
@@ -228,8 +228,8 @@ const UI = {
   const webOf = l => (KART.web && KART.web[l]) || "";
   const webUrl = l => webOf(l) ? "https://" + webOf(l).replace(/^https?:\/\//,"") : "";
   const cardUrl = () => location.origin + location.pathname + "?lang=" + lang;
-  // Virgül = kısa bekleme; telefon dahiliyi kendisi tuşlar
-  const ofisTel = digits(KART.telefonOfis) + (KART.dahili ? "," + KART.dahili : "");
+  // Dahili yalnız yazıda görünür; aramaya ve rehber kaydına eklenmez
+  const ofisTel = digits(KART.telefonOfis);
   const waAyni = KART.whatsapp && KART.telefonCep && digits(KART.whatsapp) === digits(KART.telefonCep);
 
   // Dil önceliği: ?lang= > son seçim > tarayıcı dili > EN
